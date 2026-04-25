@@ -1,0 +1,15 @@
+# Activate environment
+source venv/bin/activate
+
+# Deactivate environment
+deactivate
+
+# Delete environment
+rm -rf venv
+
+# Pull Ollama Model
+ollama pull kimi-k2.5:cloud
+
+# Run the application
+./venv/bin/python main.py
+

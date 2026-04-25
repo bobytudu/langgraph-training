@@ -1,0 +1,15 @@
+{
+  "user": {
+    "name": "Bob",
+    "age": 30,
+    "city": "New York",
+    "occupation": "Software Engineer",
+    "hobbies": ["Photography", "Hiking", "Cooking"],
+    "skills": ["Python", "JavaScript", "LangGraph"]
+  },
+  "company": {
+    "name": "TechFlow AI",
+    "mission": "To make AI agents as helpful as humans.",
+    "founded": 2024
+  }
+}
